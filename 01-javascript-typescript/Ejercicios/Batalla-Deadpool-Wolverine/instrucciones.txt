@@ -1,0 +1,24 @@
+--Deadpool y Wolverine se enfrentan en una batalla epica!.
+--Crea un programa que simula la pelea y determine un ganador.
+--El programa simula un combate por turnos, donde cada protagonista
+posee unos puntos de vidas iniciales, un ataque variable y 
+diferentes cualidades de regeneracion y evasion de ataques. 
+
+    Requisitos
+1. El usuario debe determinar la vida inicial de cada peleador.
+2. Cada personaje puede impartir un dano aleatorio:
+Deadpool: 20-100
+Wolverine: 20-120
+3. Si el ataque es el maximo el peleador que lo recibe.
+no ataca ese turno porque debe recuperarse del ataque.
+4. Cada peleador puede evitar el ataque contrario:
+Deadpool: 25%
+Wolverine: 20%
+5. Un peleador pierde si sus puntos de vida llegan a cero.
+
+    Acciones
+1. Simula una batalla.
+2. Muestra el numero del turno, pausa 1 segundo entre turnos.
+3. Muestra que pasa en cada turno.
+4. Muestra la vida en cada turno.
+5. Muestra el resultado final.
